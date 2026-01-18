@@ -1,0 +1,43 @@
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_light_background">#F8F9FA</color>
+    <color name="gray_medium">#666666</color>
+    <color name="gray_dark">#333333</color>
+    <color name="blue_gradient_start">#667eea</color>
+    <color name="blue_gradient_end">#764ba2</color>
+
+    <!-- Section Colors -->
+    <color name="green_primary">#4CAF50</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="blue_primary">#2196F3</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="orange_primary">#FF9800</color>
+    <color name="orange_light">#FFF3E0</color>
+    <color name="purple_primary">#9C27B0</color>
+    <color name="purple_light">#F3E5F5</color>
+    <color name="teal_primary">#009688</color>
+    <color name="teal_light">#E0F2F1</color>
+
+    <!-- Additional Colors -->
+    <color name="red_primary">#F44336</color>
+    <color name="red_light">#FFEBEE</color>
+    <color name="gray_light_divider">#E0E0E0</color>
+
+    <color name="gray_lighter">#FAFAFA</color>
+    <color name="gray_lightest">#F5F5F5</color>
+
+    <color name="slate_50">#f8fafc</color>
+    <color name="slate_100">#f1f5f9</color>
+    <color name="slate_150">#e2e8f0</color>
+    <color name="slate_200">#cbd5e1</color>
+    <color name="slate_700">#334155</color>
+    <color name="slate_800">#1e293b</color>\
+
+    <color name="ic_launcher_background">#FFFFFF</color>
+
+</resources>
